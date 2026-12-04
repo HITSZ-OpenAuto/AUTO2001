@@ -1,0 +1,57 @@
+{
+  ".github/workflows/trigger-workflow.yml": {
+    "size": 554,
+    "time": 1794022915,
+    "hash": "e6a56eb781daba1b1fe72594428a10e182c9e308"
+  },
+  "LICENSE": {
+    "size": 20844,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  },
+  "README.md": {
+    "size": 1074,
+    "time": 1796398291,
+    "hash": "77bdc8bb33ae902531d22a0cd44219e13da283ba"
+  },
+  "assignments/.gitkeep": {
+    "size": 0,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  },
+  "exams/.gitkeep": {
+    "size": 0,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  },
+  "exams/2021哈工大（深圳）自动化专业导论试题A.pdf": {
+    "size": 208382,
+    "time": 1764303934,
+    "hash": "4ae21ce738ade21e209ba60831a385ad0d3408a9"
+  },
+  "exams/2021哈工大（深圳）自动化专业导论试题A参考答案.docx": {
+    "size": 202209,
+    "time": 1764303934,
+    "hash": "4ae21ce738ade21e209ba60831a385ad0d3408a9"
+  },
+  "labs/.gitkeep": {
+    "size": 0,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  },
+  "notes/.gitkeep": {
+    "size": 0,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  },
+  "readme.toml": {
+    "size": 1112,
+    "time": 1796398272,
+    "hash": "6e75590556876961b0034d1045ebfb886385ad8a"
+  },
+  "slides/.gitkeep": {
+    "size": 0,
+    "time": 1764303423,
+    "hash": "a2e7a6ee47dc056c9a0fff97dd379c885746d4cd"
+  }
+}
